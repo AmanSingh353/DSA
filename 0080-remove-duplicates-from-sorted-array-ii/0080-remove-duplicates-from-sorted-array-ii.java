@@ -4,7 +4,6 @@ class Solution {
         int j = 0;
         int i = 1;
         int count = 1;
-        int result = 1;
 
         if (nums.length == 0) {
             return 0;
@@ -17,10 +16,9 @@ class Solution {
                 i++;
                 count++;
                 j++;
-                result++;
                 continue;
             }
-            if(count == 2 && (nums[i] == nums[i - 1])){
+            if (count == 2 && (nums[i] == nums[i - 1])) {
                 i++;
                 continue;
             }
@@ -32,9 +30,8 @@ class Solution {
             nums[j + 1] = nums[i];
             i++;
             j++;
-            result++;
-            
+
         }
-        return result;
+        return j+1;
     }
 }
